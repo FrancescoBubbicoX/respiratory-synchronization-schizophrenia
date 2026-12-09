@@ -9,7 +9,6 @@ Supplementary analyses assess whether the behavioral and body–brain findings a
 ## Related Resources
 
 - **Data repository (Zenodo):** https://doi.org/10.5281/zenodo.20606074
-- **Project and preregistration (OSF):** https://doi.org/10.17605/OSF.IO/KQ6YN
 
 ## Repository Structure
 
@@ -99,7 +98,13 @@ The supplementary R scripts display statistical results in the R console.
 
 ## Citation
 
-A formal citation will be added upon publication of the associated manuscript. Until then, please cite the Zenodo dataset and the OSF project when appropriate.
+If you use this code, please cite the associated article:
+
+“Predicting Others Through the Body: Respiratory Synchronization and Body–Brain Dynamics in Schizophrenia.”
+https://doi.org/10.1098/rstb.2025.0564
+
+If you use the accompanying data, please also cite the Zenodo dataset:
+https://doi.org/10.5281/zenodo.20606074
 
 ## License
 
