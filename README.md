@@ -100,8 +100,7 @@ The supplementary R scripts display statistical results in the R console.
 
 If you use this code, please cite the associated article:
 
-“Predicting Others Through the Body: Respiratory Synchronization and Body–Brain Dynamics in Schizophrenia.”
-https://doi.org/10.1098/rstb.2025.0564
+Bubbico F et al. 2026 Predicting others through the body: respiratory synchronization and body–brain dynamics in schizophrenia. Phil. Trans. R. Soc. B 382: 20250564. https://doi.org/10.1098/rstb.2025.0564
 
 If you use the accompanying data, please also cite the Zenodo dataset:
 https://doi.org/10.5281/zenodo.20606074
